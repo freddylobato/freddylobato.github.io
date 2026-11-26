@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="es" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Freddy Oswaldo Lobato Santillán | Portafolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            radix: {
+              bg: '#111113',
+              surface: '#19191b',
+              border: '#2b2b30',
+              accent: '#3e63dd',
+              accentSoft: '#5b8def',
+              muted: '#9e9ea7'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  </style>
+</head>
+<body class="bg-[#fcfcfd] text-[#1c2024] dark:bg-[#111113] dark:text-[#ededef] antialiased transition-colors duration-200">
+
+  <div class="max-w-[820px] mx-auto px-5 sm:px-8 pt-7 pb-16">
+
+    <!-- Toggle Claro / Oscuro -->
+    <div class="flex justify-end mb-4">
+      <button id="themeToggle" title="Cambiar tema" class="p-2 rounded-md border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] text-slate-600 dark:text-[#9e9ea7] hover:text-[#3e63dd] dark:hover:text-[#5b8def] transition">
+        <i data-lucide="sun" class="w-4 h-4 hidden dark:block"></i>
+        <i data-lucide="moon" class="w-4 h-4 block dark:hidden"></i>
+      </button>
+    </div>
+
+    <!-- =========================================================
+         HEADER
+         ========================================================= -->
+    <header class="flex flex-col sm:flex-row items-start sm:items-center gap-6">
+      <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-full overflow-hidden shrink-0 border-2 border-[#3e63dd]/50 bg-[#19191b] flex items-center justify-center">
+        <img src="./img/avatar.png" alt="Freddy Lobato" class="w-full h-full object-cover"
+             onerror="this.parentElement.innerHTML='<span class=\'text-3xl font-extrabold text-[#5b8def]\'>FL</span>'" />
+      </div>
+
+      <div class="space-y-2">
+        <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">
+          Freddy Oswaldo Lobato Santillán
+        </h1>
+        <p class="text-base sm:text-xl font-medium text-[#3e63dd] dark:text-[#5b8def]">
+          Tecnólogo en Desarrollo de Software · Web, .NET, Automatización y Soporte TI
+        </p>
+        <div class="flex items-center gap-1.5 text-sm text-slate-500 dark:text-[#9e9ea7]">
+          <i data-lucide="map-pin" class="w-4 h-4"></i>
+          <span>Quito, Ecuador</span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2 pt-1.5">
+          <a href="mailto:freddylobatocurriculum@gmail.com" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-md text-xs sm:text-sm font-medium bg-[#3e63dd] hover:bg-[#3358d4] text-white transition">
+            <i data-lucide="mail" class="w-4 h-4"></i>
+            <span>freddylobatocurriculum@gmail.com</span>
+          </a>
+
+          <a href="./CV_FREDDY.pdf" target="_blank" title="Descargar CV en PDF" class="inline-flex items-center justify-center w-9 h-9 rounded-md border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] hover:border-[#3e63dd] text-slate-700 dark:text-[#ededef] transition">
+            <i data-lucide="file-text" class="w-4 h-4"></i>
+          </a>
+
+          <a href="https://github.com/freddylobato" target="_blank" title="GitHub (@FreddyLobato)" class="inline-flex items-center gap-1.5 px-3 h-9 rounded-md border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] hover:border-[#3e63dd] text-xs font-medium text-slate-700 dark:text-[#ededef] transition">
+            <i data-lucide="github" class="w-4 h-4"></i>
+            <span>@FreddyLobato</span>
+          </a>
+
+          <a href="https://wa.me/593967701259" target="_blank" title="WhatsApp: 096 770 1259" class="inline-flex items-center justify-center w-9 h-9 rounded-md border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] hover:border-[#3e63dd] text-slate-700 dark:text-[#ededef] transition">
+            <i data-lucide="phone" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <hr class="my-8 border-slate-200 dark:border-[#2b2b30]" />
+
+    <!-- =========================================================
+         SOBRE MÍ
+         ========================================================= -->
+    <section class="space-y-3">
+      <h2 class="text-xl sm:text-2xl font-bold tracking-tight">Sobre mí</h2>
+      <p class="text-sm sm:text-base text-slate-600 dark:text-[#b4b4bb] leading-relaxed">
+        Tecnólogo Superior en Desarrollo de Software (IST Vicente León, registro SENESCYT) y estudiante de Ingeniería en Sistemas Inteligentes (UBE). Experiencia práctica en desarrollo web, aplicaciones de escritorio en .NET (C#), sistemas con panel administrativo, apps móviles en Java, automatización con Python y soporte técnico Nivel 1. Manejo práctico de administración de hosting (Linux/Hostinger), entornos con Docker, tareas <code class="text-xs px-1 rounded bg-slate-200/60 dark:bg-[#19191b]">cron</code>, correo corporativo (IMAP/POP3/SMTP), redes básicas (TCP/IP, LAN/Wi-Fi) y seguridad defensiva aplicada (<code class="text-xs px-1 rounded bg-slate-200/60 dark:bg-[#19191b]">.htaccess</code>).
+      </p>
+    </section>
+
+    <hr class="my-8 border-slate-200 dark:border-[#2b2b30]" />
+
+    <!-- =========================================================
+         TECNOLOGÍAS
+         ========================================================= -->
+    <section class="space-y-4">
+      <h2 class="text-xl sm:text-2xl font-bold tracking-tight">Tecnologías</h2>
+      <div class="flex flex-wrap gap-2">
+        <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md text-xs sm:text-sm font-medium border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b]">
+          <i class="devicon-python-plain colored text-base"></i> Python
+        </span>
+        <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md text-xs sm:text-sm font-medium border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b]">
+          <i class="devicon-csharp-plain colored text-base"></i> C# / .NET
+        </span>
+        <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md text-xs sm:text-sm font-medium border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b]">
+          <i class="devicon-java-plain colored text-base"></i> Java
+        </span>
+        <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md text-xs sm:text-sm font-medium border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b]">
+          <i class="devicon-javascript-plain colored text-base"></i> JavaScript
+        </span>
+        <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md text-xs sm:text-sm font-medium border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b]">
+          <i class="devicon-typescript-plain colored text-base"></i> TypeScript
+        </span>
+        <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md text-xs sm:text-sm font-medium border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b]">
+          <i class="devicon-php-plain colored text-base"></i> PHP
+        </span>
+        <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md text-xs sm:text-sm font-medium border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b]">
+          <i class="devicon-react-original colored text-base"></i> React
+        </span>
+        <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md text-xs sm:text-sm font-medium border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b]">
+          <i class="devicon-nodejs-plain colored text-base"></i> Node.js
+        </span>
+        <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md text-xs sm:text-sm font-medium border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b]">
+          <i data-lucide="database" class="w-4 h-4 text-[#3e63dd] dark:text-[#5b8def]"></i> SQL
+        </span>
+        <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md text-xs sm:text-sm font-medium border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b]">
+          <i class="devicon-linux-plain text-base"></i> Linux
+        </span>
+        <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md text-xs sm:text-sm font-medium border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b]">
+          <i class="devicon-docker-plain colored text-base"></i> Docker
+        </span>
+        <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md text-xs sm:text-sm font-medium border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b]">
+          <i class="devicon-git-plain colored text-base"></i> Git
+        </span>
+        <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md text-xs sm:text-sm font-medium border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b]">
+          <i class="devicon-androidstudio-plain colored text-base"></i> Android Studio
+        </span>
+        <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md text-xs sm:text-sm font-medium border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b]">
+          <i data-lucide="layout-grid" class="w-4 h-4 text-[#3e63dd] dark:text-[#5b8def]"></i> CMSs
+        </span>
+      </div>
+    </section>
+
+    <hr class="my-8 border-slate-200 dark:border-[#2b2b30]" />
+
+    <!-- =========================================================
+         EXPERIENCIA
+         ========================================================= -->
+    <section class="space-y-6">
+      <h2 class="text-xl sm:text-2xl font-bold tracking-tight">Experiencia</h2>
+
+      <!-- Item 1: Alquimia Design -->
+      <div class="flex items-start gap-4">
+        <div class="w-11 h-11 rounded-full shrink-0 bg-[#3e63dd]/15 text-[#3e63dd] dark:text-[#5b8def] flex items-center justify-center mt-0.5">
+          <i data-lucide="layers" class="w-5 h-5"></i>
+        </div>
+        <div class="flex-1 min-w-0 space-y-1">
+          <h3 class="text-base font-bold leading-snug">Alquimia Design</h3>
+          <p class="text-sm font-medium text-slate-700 dark:text-[#d4d4d8]">Desarrollador Web & Panel Administrativo</p>
+          <p class="text-sm text-slate-600 dark:text-[#9e9ea7] leading-relaxed">
+            Desarrollo del sistema web de invitaciones digitales interactivas en React, TypeScript y MySQL con panel administrativo para gestión de eventos e invitados, apertura animada de sobre, pase descargable en PNG, agenda (.ics) y confirmación vía WhatsApp, además del despliegue de la plataforma web corporativa con Cloudinary y Cloudflare.
+          </p>
+        </div>
+        <div class="shrink-0 flex flex-col items-end gap-2">
+          <span class="px-2.5 py-1 rounded-md text-xs font-medium border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] text-slate-600 dark:text-[#9e9ea7]">
+            2026 - Actualidad
+          </span>
+          <a href="https://www.alquimiadesign.com" target="_blank" title="Visitar alquimiadesign.com" class="w-8 h-8 rounded-md border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] hover:border-[#3e63dd] flex items-center justify-center transition">
+            <i data-lucide="link" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Item 2: Premium Roses -->
+      <div class="flex items-start gap-4">
+        <div class="w-11 h-11 rounded-full shrink-0 bg-[#3e63dd]/15 text-[#3e63dd] dark:text-[#5b8def] flex items-center justify-center mt-0.5">
+          <i data-lucide="globe" class="w-5 h-5"></i>
+        </div>
+        <div class="flex-1 min-w-0 space-y-1">
+          <h3 class="text-base font-bold leading-snug">Premium Roses</h3>
+          <p class="text-sm font-medium text-slate-700 dark:text-[#d4d4d8]">Desarrollador Web, Software (.NET) & Soporte TI (Nivel 1)</p>
+          <p class="text-sm text-slate-600 dark:text-[#9e9ea7] leading-relaxed">
+            Desarrollo de software de escritorio en .NET (C# / WinForms / SQLite) para control de ingresos, egresos, facturación, guías de despacho, liquidación a proveedores y reportes en PDF. Creación y mantenimiento del portal corporativo (<code class="text-xs px-1 rounded bg-slate-200/60 dark:bg-[#19191b]">rosespremium.com</code>) en Hostinger con hardening <code class="text-xs px-1 rounded bg-slate-200/60 dark:bg-[#19191b]">.htaccess</code>, respaldos <code class="text-xs px-1 rounded bg-slate-200/60 dark:bg-[#19191b]">cron</code> y correos corporativos, junto con soporte técnico Nivel 1 y herramienta interna de tickets para seguimiento de incidencias.
+          </p>
+        </div>
+        <div class="shrink-0 flex flex-col items-end gap-2">
+          <span class="px-2.5 py-1 rounded-md text-xs font-medium border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] text-slate-600 dark:text-[#9e9ea7]">
+            2024 - 2025
+          </span>
+          <a href="https://rosespremium.com" target="_blank" title="Visitar rosespremium.com" class="w-8 h-8 rounded-md border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] hover:border-[#3e63dd] flex items-center justify-center transition">
+            <i data-lucide="link" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Item 3: Proyectos Independientes -->
+      <div class="flex items-start gap-4">
+        <div class="w-11 h-11 rounded-full shrink-0 bg-[#3e63dd]/15 text-[#3e63dd] dark:text-[#5b8def] flex items-center justify-center mt-0.5">
+          <i data-lucide="terminal" class="w-5 h-5"></i>
+        </div>
+        <div class="flex-1 min-w-0 space-y-1">
+          <h3 class="text-base font-bold leading-snug">Proyectos Independientes</h3>
+          <p class="text-sm font-medium text-slate-700 dark:text-[#d4d4d8]">Desarrollador Backend & Automatización (Bots y APIs)</p>
+          <p class="text-sm text-slate-600 dark:text-[#9e9ea7] leading-relaxed">
+            Bot transaccional en Python bajo patrón MVC con SQLAlchemy (SQLite/PostgreSQL), caché con TTL condicional, validación de entradas y panel admin. Implementación de cobros con Telegram Stars (XTR), webhooks con Flask, procesamiento de imágenes en Base64 (Pillow) y consumo de APIs REST.
+          </p>
+        </div>
+        <div class="shrink-0 flex flex-col items-end gap-2">
+          <span class="px-2.5 py-1 rounded-md text-xs font-medium border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] text-slate-600 dark:text-[#9e9ea7]">
+            2023 - Actualidad
+          </span>
+        </div>
+      </div>
+
+      <!-- Item 4: Pasantías Técnicas -->
+      <div class="flex items-start gap-4">
+        <div class="w-11 h-11 rounded-full shrink-0 bg-[#3e63dd]/15 text-[#3e63dd] dark:text-[#5b8def] flex items-center justify-center mt-0.5">
+          <i data-lucide="database" class="w-5 h-5"></i>
+        </div>
+        <div class="flex-1 min-w-0 space-y-1">
+          <h3 class="text-base font-bold leading-snug">GAD Municipal de Latacunga / Ministerio de Salud Pública (MSP)</h3>
+          <p class="text-sm font-medium text-slate-700 dark:text-[#d4d4d8]">Pasantías Técnicas — Desarrollo Móvil y Digitación</p>
+          <p class="text-sm text-slate-600 dark:text-[#9e9ea7] leading-relaxed">
+            Autor de la idea y desarrollo colaborativo de la aplicación móvil turística <em>Latactouristic</em> (2019) en Android Studio y Java (destacada en medios como Diario La Hora y El Universo), y labor como digitador con apoyo operativo en bases de datos durante la campaña de vacunación COVID-19 en el MSP (2021).
+          </p>
+        </div>
+        <div class="shrink-0 flex flex-col items-end gap-2">
+          <span class="px-2.5 py-1 rounded-md text-xs font-medium border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] text-slate-600 dark:text-[#9e9ea7]">
+            2019 - 2021
+          </span>
+          <button onclick="openGallery(8)" title="Ver respaldo de pasantías y prensa" class="w-8 h-8 rounded-md border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] hover:border-[#3e63dd] text-[#3e63dd] dark:text-[#5b8def] flex items-center justify-center transition">
+            <i data-lucide="shield-check" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <hr class="my-8 border-slate-200 dark:border-[#2b2b30]" />
+
+    <!-- =========================================================
+         PROYECTOS
+         ========================================================= -->
+    <section class="space-y-8">
+      <h2 class="text-xl sm:text-2xl font-bold tracking-tight">Proyectos</h2>
+
+      <!-- Proyecto 1: Alquimia Design -->
+      <div class="flex items-start gap-4">
+        <div class="w-11 h-11 rounded-full shrink-0 bg-[#3e63dd]/15 text-[#3e63dd] dark:text-[#5b8def] flex items-center justify-center mt-0.5">
+          <i data-lucide="layers" class="w-5 h-5"></i>
+        </div>
+        <div class="flex-1 min-w-0 space-y-2.5">
+          <div>
+            <h3 class="text-base font-bold leading-snug">Alquimia Design — Sistema Web de Invitaciones Digitales</h3>
+            <p class="text-sm font-medium text-slate-700 dark:text-[#d4d4d8]">Panel Administrativo, Vista de Eventos & Sitio Web Corporativo</p>
+          </div>
+
+          <p class="text-sm text-slate-600 dark:text-[#9e9ea7] leading-relaxed">
+            Plataforma web para diseño y gestión de invitaciones digitales interactivas e identidad visual de eventos. Integra panel administrativo conectado a SQL, apertura animada de sobre, descarga automática de pase en PNG, agenda en calendario (.ics) y confirmación vía WhatsApp.
+          </p>
+
+          <div class="flex flex-wrap gap-1.5">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded text-xs border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b]">
+              <i class="devicon-react-original colored"></i> React
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded text-xs border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b]">
+              <i class="devicon-typescript-plain colored"></i> TypeScript
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded text-xs border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b]">
+              <i data-lucide="database" class="w-3.5 h-3.5 text-[#3e63dd] dark:text-[#5b8def]"></i> SQL
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded text-xs border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b]">
+              <i class="devicon-cloudflare-plain colored"></i> Cloudflare
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+            <figure onclick="openGallery(0)" class="group cursor-pointer rounded-lg overflow-hidden border border-slate-200 dark:border-[#2b2b30] bg-slate-100 dark:bg-[#19191b]">
+              <div class="aspect-video flex items-center justify-center overflow-hidden">
+                <img src="./img/saas-sobre.png" alt="Interfaz cliente Alquimia Design" class="w-full h-full object-cover group-hover:scale-105 transition duration-300"
+                     onerror="this.parentElement.innerHTML='<span class=\'text-xs text-[#9e9ea7] px-3 text-center\'>Vista Cliente: img/saas-sobre.png</span>'" />
+              </div>
+              <figcaption class="px-3 py-1.5 text-xs text-slate-500 dark:text-[#9e9ea7] flex justify-between items-center border-t border-slate-200 dark:border-[#2b2b30]">
+                <span>Vista Invitación & Pase PNG</span>
+                <span class="text-[#3e63dd] dark:text-[#5b8def]">Ampliar</span>
+              </figcaption>
+            </figure>
+
+            <figure onclick="openGallery(1)" class="group cursor-pointer rounded-lg overflow-hidden border border-slate-200 dark:border-[#2b2b30] bg-slate-100 dark:bg-[#19191b]">
+              <div class="aspect-video flex items-center justify-center overflow-hidden">
+                <img src="./img/saas-panel.png" alt="Panel administrativo Alquimia Design" class="w-full h-full object-cover group-hover:scale-105 transition duration-300"
+                     onerror="this.parentElement.innerHTML='<span class=\'text-xs text-[#9e9ea7] px-3 text-center\'>Panel Admin: img/saas-panel.png</span>'" />
+              </div>
+              <figcaption class="px-3 py-1.5 text-xs text-slate-500 dark:text-[#9e9ea7] flex justify-between items-center border-t border-slate-200 dark:border-[#2b2b30]">
+                <span>Panel Admin & Gestión SQL</span>
+                <span class="text-[#3e63dd] dark:text-[#5b8def]">Ampliar</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="shrink-0 flex flex-col gap-2">
+          <a href="https://www.alquimiadesign.com" target="_blank" title="Abrir alquimiadesign.com" class="w-8 h-8 rounded-md border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] hover:border-[#3e63dd] flex items-center justify-center transition">
+            <i data-lucide="link" class="w-3.5 h-3.5"></i>
+          </a>
+          <button onclick="openGallery(0)" title="Ampliar vistas" class="w-8 h-8 rounded-md border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] hover:border-[#3e63dd] flex items-center justify-center transition">
+            <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Proyecto 2: Premium Roses -->
+      <div class="flex items-start gap-4">
+        <div class="w-11 h-11 rounded-full shrink-0 bg-[#3e63dd]/15 text-[#3e63dd] dark:text-[#5b8def] flex items-center justify-center mt-0.5">
+          <i data-lucide="layout" class="w-5 h-5"></i>
+        </div>
+        <div class="flex-1 min-w-0 space-y-2.5">
+          <div>
+            <h3 class="text-base font-bold leading-snug">Premium Roses — Sistema .NET (C#), Portal Web & Herramienta de Tickets</h3>
+            <p class="text-sm font-medium text-slate-700 dark:text-[#d4d4d8]">Software de Gestión Operativa, Sitio Corporativo & Soporte TI</p>
+          </div>
+
+          <p class="text-sm text-slate-600 dark:text-[#9e9ea7] leading-relaxed">
+            Aplicación de escritorio en .NET (C# / WinForms / SQLite) para control de ingresos, egresos, facturación, guías de despacho, liquidación a proveedores y reportes PDF; portal corporativo en Hostinger con hardening <code class="text-xs px-1 rounded bg-slate-200/60 dark:bg-[#19191b]">.htaccess</code> y respaldos <code class="text-xs px-1 rounded bg-slate-200/60 dark:bg-[#19191b]">cron</code>; y herramienta interna de tickets para seguimiento de incidencias de hardware y red.
+          </p>
+
+          <div class="flex flex-wrap gap-1.5">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded text-xs border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b]">
+              <i class="devicon-csharp-plain colored"></i> C# / .NET
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded text-xs border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b]">
+              <i data-lucide="database" class="w-3.5 h-3.5 text-[#3e63dd] dark:text-[#5b8def]"></i> SQL
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded text-xs border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b]">
+              <i data-lucide="layout-grid" class="w-3.5 h-3.5 text-[#3e63dd] dark:text-[#5b8def]"></i> CMSs
+            </span>
+          </div>
+
+          <figure onclick="openGallery(2)" class="group cursor-pointer max-w-md rounded-lg overflow-hidden border border-slate-200 dark:border-[#2b2b30] bg-slate-100 dark:bg-[#19191b]">
+            <div class="aspect-video flex items-center justify-center overflow-hidden">
+              <img src="./img/web-roses.png" alt="Sitio web Premium Roses" class="w-full h-full object-cover group-hover:scale-105 transition duration-300"
+                   onerror="this.parentElement.innerHTML='<span class=\'text-xs text-[#9e9ea7] px-3 text-center\'>Vista Web: img/web-roses.png</span>'" />
+            </div>
+          </figure>
+        </div>
+
+        <div class="shrink-0 flex flex-col gap-2">
+          <a href="https://rosespremium.com" target="_blank" title="Abrir rosespremium.com" class="w-8 h-8 rounded-md border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] hover:border-[#3e63dd] flex items-center justify-center transition">
+            <i data-lucide="link" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Proyecto 3: Bot Transaccional MVC -->
+      <div class="flex items-start gap-4">
+        <div class="w-11 h-11 rounded-full shrink-0 bg-[#3e63dd]/15 text-[#3e63dd] dark:text-[#5b8def] flex items-center justify-center mt-0.5">
+          <i data-lucide="bot" class="w-5 h-5"></i>
+        </div>
+        <div class="flex-1 min-w-0 space-y-2">
+          <div>
+            <h3 class="text-base font-bold leading-snug">Bot Transaccional de Consultas & Pagos (Arquitectura MVC)</h3>
+            <p class="text-sm font-medium text-slate-700 dark:text-[#d4d4d8]">Python, Flask Webhooks, SQLAlchemy & Telegram Stars</p>
+          </div>
+          <p class="text-sm text-slate-600 dark:text-[#9e9ea7] leading-relaxed">
+            Bot modular desarrollado en Python bajo arquitectura MVC con persistencia en SQL mediante SQLAlchemy, sistema de caché inteligente con TTL condicional, validación de entradas, panel de administración, procesamiento de imágenes en Base64 (Pillow) y pasarela de créditos con Telegram Stars (XTR).
+          </p>
+          <div class="flex flex-wrap gap-1.5">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded text-xs border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b]">
+              <i class="devicon-python-plain colored"></i> Python
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded text-xs border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b]">
+              <i data-lucide="database" class="w-3.5 h-3.5 text-[#3e63dd] dark:text-[#5b8def]"></i> SQL
+            </span>
+          </div>
+        </div>
+        <div class="shrink-0 flex flex-col gap-2">
+          <a href="https://github.com/freddylobato" target="_blank" title="Ver código en GitHub" class="w-8 h-8 rounded-md border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] hover:border-[#3e63dd] text-slate-700 dark:text-[#ededef] flex items-center justify-center transition">
+            <i data-lucide="github" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Proyecto 4: Latactouristic -->
+      <div class="flex items-start gap-4">
+        <div class="w-11 h-11 rounded-full shrink-0 bg-[#3e63dd]/15 text-[#3e63dd] dark:text-[#5b8def] flex items-center justify-center mt-0.5">
+          <i data-lucide="smartphone" class="w-5 h-5"></i>
+        </div>
+        <div class="flex-1 min-w-0 space-y-2">
+          <div>
+            <h3 class="text-base font-bold leading-snug">Latactouristic (2019)</h3>
+            <p class="text-sm font-medium text-slate-700 dark:text-[#d4d4d8]">Aplicación Móvil Turística Nativa (Android)</p>
+          </div>
+          <p class="text-sm text-slate-600 dark:text-[#9e9ea7] leading-relaxed">
+            Autor de la idea y desarrollo colaborativo de aplicación móvil nativa en Android Studio y Java para el GAD Municipal de Latacunga. Proyecto destacado en medios nacionales como <em>Diario La Hora</em> y <em>El Universo</em>.
+          </p>
+          <div class="flex flex-wrap gap-1.5">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded text-xs border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b]">
+              <i class="devicon-java-plain colored"></i> Java
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded text-xs border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b]">
+              <i class="devicon-androidstudio-plain colored"></i> Android Studio
+            </span>
+          </div>
+        </div>
+        <div class="shrink-0">
+          <button onclick="openGallery(8)" title="Ver publicación y respaldo" class="w-8 h-8 rounded-md border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] hover:border-[#3e63dd] text-[#3e63dd] dark:text-[#5b8def] flex items-center justify-center transition">
+            <i data-lucide="shield-check" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <hr class="my-8 border-slate-200 dark:border-[#2b2b30]" />
+
+    <!-- =========================================================
+         FORMACIÓN ACADÉMICA
+         ========================================================= -->
+    <section class="space-y-6">
+      <h2 class="text-xl sm:text-2xl font-bold tracking-tight">Formación</h2>
+
+      <!-- Formación 1: UBE -->
+      <div class="flex items-start gap-4">
+        <div class="w-11 h-11 rounded-full shrink-0 bg-[#3e63dd]/15 text-[#3e63dd] dark:text-[#5b8def] flex items-center justify-center mt-0.5">
+          <i data-lucide="book-open" class="w-5 h-5"></i>
+        </div>
+        <div class="flex-1 min-w-0 space-y-1">
+          <h3 class="text-base font-bold leading-snug">Universidad Bolivariana del Ecuador (UBE)</h3>
+          <p class="text-sm font-medium text-slate-700 dark:text-[#d4d4d8]">Ingeniería en Sistemas Inteligentes</p>
+          <p class="text-sm text-slate-600 dark:text-[#9e9ea7]">Programa de homologación universitaria en curso.</p>
+        </div>
+        <div class="shrink-0">
+          <span class="px-2.5 py-1 rounded-md text-xs font-medium border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] text-slate-600 dark:text-[#9e9ea7]">
+            2026 - Actualidad
+          </span>
+        </div>
+      </div>
+
+      <!-- Formación 2: IST Vicente León -->
+      <div class="flex items-start gap-4">
+        <div class="w-11 h-11 rounded-full shrink-0 bg-[#3e63dd]/15 text-[#3e63dd] dark:text-[#5b8def] flex items-center justify-center mt-0.5">
+          <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+        </div>
+        <div class="flex-1 min-w-0 space-y-1">
+          <h3 class="text-base font-bold leading-snug">Instituto Superior Tecnológico Vicente León</h3>
+          <p class="text-sm font-medium text-slate-700 dark:text-[#d4d4d8]">Tecnólogo Superior en Desarrollo de Software</p>
+          <p class="text-sm text-slate-600 dark:text-[#9e9ea7]">Título de tercer nivel debidamente registrado en la SENESCYT.</p>
+        </div>
+        <div class="shrink-0 flex flex-col items-end gap-2">
+          <span class="px-2.5 py-1 rounded-md text-xs font-medium border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] text-slate-600 dark:text-[#9e9ea7]">
+            Graduado
+          </span>
+          <button onclick="openGallery(3)" title="Ver título SENESCYT" class="w-8 h-8 rounded-md border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] hover:border-[#3e63dd] text-[#3e63dd] dark:text-[#5b8def] flex items-center justify-center transition">
+            <i data-lucide="shield-check" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Formación 3: Colegio Cinco de Junio -->
+      <div class="flex items-start gap-4">
+        <div class="w-11 h-11 rounded-full shrink-0 bg-[#3e63dd]/15 text-[#3e63dd] dark:text-[#5b8def] flex items-center justify-center mt-0.5">
+          <i data-lucide="school" class="w-5 h-5"></i>
+        </div>
+        <div class="flex-1 min-w-0 space-y-1">
+          <h3 class="text-base font-bold leading-snug">Colegio Cinco de Junio</h3>
+          <p class="text-sm font-medium text-slate-700 dark:text-[#d4d4d8]">Bachiller en Servicios y Aplicaciones Informáticas</p>
+          <p class="text-sm text-slate-600 dark:text-[#9e9ea7]">Formación técnica secundaria en informática y sistemas.</p>
+        </div>
+        <div class="shrink-0">
+          <span class="px-2.5 py-1 rounded-md text-xs font-medium border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] text-slate-600 dark:text-[#9e9ea7]">
+            Graduado
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <hr class="my-8 border-slate-200 dark:border-[#2b2b30]" />
+
+    <!-- =========================================================
+         CERTIFICACIONES Y CURSOS
+         ========================================================= -->
+    <section class="space-y-6">
+      <h2 class="text-xl sm:text-2xl font-bold tracking-tight">Certificaciones</h2>
+
+      <!-- Certificación 1: UEA -->
+      <div class="flex items-start gap-4">
+        <div class="w-11 h-11 rounded-full shrink-0 bg-[#3e63dd]/15 text-[#3e63dd] dark:text-[#5b8def] flex items-center justify-center mt-0.5">
+          <i data-lucide="award" class="w-5 h-5"></i>
+        </div>
+        <div class="flex-1 min-w-0 space-y-1">
+          <h3 class="text-base font-bold leading-snug">Universidad Estatal Amazónica (UEA)</h3>
+          <p class="text-sm font-medium text-slate-700 dark:text-[#d4d4d8]">Transformación Digital, IA y Ciberseguridad</p>
+          <p class="text-sm text-slate-600 dark:text-[#9e9ea7]">Congreso Internacional Amazónico y ponencia de desarrollo tecnológico.</p>
+        </div>
+        <div class="shrink-0 flex flex-col items-end gap-2">
+          <span class="px-2.5 py-1 rounded-md text-xs font-medium border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] text-slate-600 dark:text-[#9e9ea7]">
+            Oct 2025
+          </span>
+          <button onclick="openGallery(4)" title="Ver certificado UEA" class="w-8 h-8 rounded-md border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] hover:border-[#3e63dd] text-[#3e63dd] dark:text-[#5b8def] flex items-center justify-center transition">
+            <i data-lucide="shield-check" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Certificación 2: SEINSAO -->
+      <div class="flex items-start gap-4">
+        <div class="w-11 h-11 rounded-full shrink-0 bg-[#3e63dd]/15 text-[#3e63dd] dark:text-[#5b8def] flex items-center justify-center mt-0.5">
+          <i data-lucide="award" class="w-5 h-5"></i>
+        </div>
+        <div class="flex-1 min-w-0 space-y-1">
+          <h3 class="text-base font-bold leading-snug">SEINSAO</h3>
+          <p class="text-sm font-medium text-slate-700 dark:text-[#d4d4d8]">Prevención de Riesgos Laborales: Construcción y Obras Públicas</p>
+          <p class="text-sm text-slate-600 dark:text-[#9e9ea7]">Certificación de seguridad laboral y normativa operativa (48 horas).</p>
+        </div>
+        <div class="shrink-0 flex flex-col items-end gap-2">
+          <span class="px-2.5 py-1 rounded-md text-xs font-medium border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] text-slate-600 dark:text-[#9e9ea7]">
+            2023 · 48h
+          </span>
+          <button onclick="openGallery(5)" title="Ver certificado SEINSAO" class="w-8 h-8 rounded-md border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] hover:border-[#3e63dd] text-[#3e63dd] dark:text-[#5b8def] flex items-center justify-center transition">
+            <i data-lucide="shield-check" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Certificación 3: Tendencias Actuales de Programación -->
+      <div class="flex items-start gap-4">
+        <div class="w-11 h-11 rounded-full shrink-0 bg-[#3e63dd]/15 text-[#3e63dd] dark:text-[#5b8def] flex items-center justify-center mt-0.5">
+          <i data-lucide="award" class="w-5 h-5"></i>
+        </div>
+        <div class="flex-1 min-w-0 space-y-1">
+          <h3 class="text-base font-bold leading-snug">Tendencias Actuales de Programación</h3>
+          <p class="text-sm font-medium text-slate-700 dark:text-[#d4d4d8]">Capacitación Técnica en Desarrollo de Software</p>
+          <p class="text-sm text-slate-600 dark:text-[#9e9ea7]">Actualización en herramientas y paradigmas modernos de programación (20 horas).</p>
+        </div>
+        <div class="shrink-0 flex flex-col items-end gap-2">
+          <span class="px-2.5 py-1 rounded-md text-xs font-medium border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] text-slate-600 dark:text-[#9e9ea7]">
+            2021 · 20h
+          </span>
+          <button onclick="openGallery(6)" title="Ver certificado" class="w-8 h-8 rounded-md border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] hover:border-[#3e63dd] text-[#3e63dd] dark:text-[#5b8def] flex items-center justify-center transition">
+            <i data-lucide="shield-check" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Certificación 4: I Jornada de Investigación Vicente León -->
+      <div class="flex items-start gap-4">
+        <div class="w-11 h-11 rounded-full shrink-0 bg-[#3e63dd]/15 text-[#3e63dd] dark:text-[#5b8def] flex items-center justify-center mt-0.5">
+          <i data-lucide="award" class="w-5 h-5"></i>
+        </div>
+        <div class="flex-1 min-w-0 space-y-1">
+          <h3 class="text-base font-bold leading-snug">I Jornada de Investigación Vicente León</h3>
+          <p class="text-sm font-medium text-slate-700 dark:text-[#d4d4d8]">Tecnologías de la Información y Comunicación (TIC) y Seguridad</p>
+          <p class="text-sm text-slate-600 dark:text-[#9e9ea7]">Jornada académica e investigativa multidisciplinaria (40 horas).</p>
+        </div>
+        <div class="shrink-0 flex flex-col items-end gap-2">
+          <span class="px-2.5 py-1 rounded-md text-xs font-medium border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] text-slate-600 dark:text-[#9e9ea7]">
+            2019 · 40h
+          </span>
+          <button onclick="openGallery(7)" title="Ver certificado" class="w-8 h-8 rounded-md border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] hover:border-[#3e63dd] text-[#3e63dd] dark:text-[#5b8def] flex items-center justify-center transition">
+            <i data-lucide="shield-check" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <hr class="my-8 border-slate-200 dark:border-[#2b2b30]" />
+
+    <!-- =========================================================
+         EXTRA · CERTIFICADOS Y RESPALDOS VISUALES
+         ========================================================= -->
+    <section class="space-y-4">
+      <div class="flex items-baseline justify-between">
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight">Extra · Certificados & Respaldos Visuales</h2>
+        <span class="text-xs text-slate-500 dark:text-[#9e9ea7]">Clic para ampliar</span>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <article onclick="openGallery(3)" class="group cursor-pointer rounded-xl border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] overflow-hidden hover:border-[#3e63dd] transition">
+          <div class="aspect-[4/3] bg-slate-100 dark:bg-black/40 flex items-center justify-center overflow-hidden">
+            <img src="./img/cert-senescyt.png" alt="Título SENESCYT" class="w-full h-full object-cover group-hover:scale-105 transition duration-300"
+                 onerror="this.parentElement.innerHTML='<span class=\'text-xs text-[#9e9ea7] px-3 text-center\'>img/cert-senescyt.png</span>'" />
+          </div>
+          <div class="p-3.5 space-y-1">
+            <h3 class="text-sm font-bold">Título SENESCYT</h3>
+            <p class="text-xs text-slate-600 dark:text-[#9e9ea7]">Tecnólogo Superior en Desarrollo de Software (ISTVL).</p>
+          </div>
+        </article>
+
+        <article onclick="openGallery(4)" class="group cursor-pointer rounded-xl border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] overflow-hidden hover:border-[#3e63dd] transition">
+          <div class="aspect-[4/3] bg-slate-100 dark:bg-black/40 flex items-center justify-center overflow-hidden">
+            <img src="./img/cert-uea.png" alt="Certificado UEA" class="w-full h-full object-cover group-hover:scale-105 transition duration-300"
+                 onerror="this.parentElement.innerHTML='<span class=\'text-xs text-[#9e9ea7] px-3 text-center\'>img/cert-uea.png</span>'" />
+          </div>
+          <div class="p-3.5 space-y-1">
+            <h3 class="text-sm font-bold">Congreso IA & Ciberseguridad</h3>
+            <p class="text-xs text-slate-600 dark:text-[#9e9ea7]">Universidad Estatal Amazónica (Octubre 2025).</p>
+          </div>
+        </article>
+
+        <article onclick="openGallery(5)" class="group cursor-pointer rounded-xl border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] overflow-hidden hover:border-[#3e63dd] transition">
+          <div class="aspect-[4/3] bg-slate-100 dark:bg-black/40 flex items-center justify-center overflow-hidden">
+            <img src="./img/cert-seinsao.png" alt="Certificado SEINSAO" class="w-full h-full object-cover group-hover:scale-105 transition duration-300"
+                 onerror="this.parentElement.innerHTML='<span class=\'text-xs text-[#9e9ea7] px-3 text-center\'>img/cert-seinsao.png</span>'" />
+          </div>
+          <div class="p-3.5 space-y-1">
+            <h3 class="text-sm font-bold">Prevención de Riesgos (48h)</h3>
+            <p class="text-xs text-slate-600 dark:text-[#9e9ea7]">Certificación técnica SEINSAO (2023).</p>
+          </div>
+        </article>
+
+        <article onclick="openGallery(6)" class="group cursor-pointer rounded-xl border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] overflow-hidden hover:border-[#3e63dd] transition">
+          <div class="aspect-[4/3] bg-slate-100 dark:bg-black/40 flex items-center justify-center overflow-hidden">
+            <img src="./img/cert-programacion.png" alt="Tendencias Actuales de Programación" class="w-full h-full object-cover group-hover:scale-105 transition duration-300"
+                 onerror="this.parentElement.innerHTML='<span class=\'text-xs text-[#9e9ea7] px-3 text-center\'>img/cert-programacion.png</span>'" />
+          </div>
+          <div class="p-3.5 space-y-1">
+            <h3 class="text-sm font-bold">Tendencias de Programación</h3>
+            <p class="text-xs text-slate-600 dark:text-[#9e9ea7]">Capacitación técnica (2021 · 20 horas).</p>
+          </div>
+        </article>
+
+        <article onclick="openGallery(7)" class="group cursor-pointer rounded-xl border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] overflow-hidden hover:border-[#3e63dd] transition">
+          <div class="aspect-[4/3] bg-slate-100 dark:bg-black/40 flex items-center justify-center overflow-hidden">
+            <img src="./img/cert-jornada.png" alt="I Jornada de Investigación Vicente León" class="w-full h-full object-cover group-hover:scale-105 transition duration-300"
+                 onerror="this.parentElement.innerHTML='<span class=\'text-xs text-[#9e9ea7] px-3 text-center\'>img/cert-jornada.png</span>'" />
+          </div>
+          <div class="p-3.5 space-y-1">
+            <h3 class="text-sm font-bold">Jornada TIC & Seguridad</h3>
+            <p class="text-xs text-slate-600 dark:text-[#9e9ea7]">IST Vicente León (2019 · 40 horas).</p>
+          </div>
+        </article>
+
+        <article onclick="openGallery(8)" class="group cursor-pointer rounded-xl border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] overflow-hidden hover:border-[#3e63dd] transition">
+          <div class="aspect-[4/3] bg-slate-100 dark:bg-black/40 flex items-center justify-center overflow-hidden">
+            <img src="./img/cert-pasantias.png" alt="Pasantías y Prensa Latactouristic" class="w-full h-full object-cover group-hover:scale-105 transition duration-300"
+                 onerror="this.parentElement.innerHTML='<span class=\'text-xs text-[#9e9ea7] px-3 text-center\'>img/cert-pasantias.png</span>'" />
+          </div>
+          <div class="p-3.5 space-y-1">
+            <h3 class="text-sm font-bold">Pasantías & Prensa Nacional</h3>
+            <p class="text-xs text-slate-600 dark:text-[#9e9ea7]">MSP / GAD Latacunga y notas de Latactouristic.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <hr class="my-8 border-slate-200 dark:border-[#2b2b30]" />
+
+    <!-- =========================================================
+         FOOTER
+         ========================================================= -->
+    <footer class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <span class="text-sm font-bold">Freddy Oswaldo Lobato Santillán</span>
+      <div class="flex flex-wrap items-center gap-2">
+        <a href="mailto:freddylobatocurriculum@gmail.com" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md text-xs font-medium bg-[#3e63dd] hover:bg-[#3358d4] text-white transition">
+          <i data-lucide="mail" class="w-3.5 h-3.5"></i>
+          <span>freddylobatocurriculum@gmail.com</span>
+        </a>
+        <a href="./CV_FREDDY.pdf" target="_blank" title="CV PDF" class="inline-flex items-center justify-center w-8 h-8 rounded-md border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] hover:border-[#3e63dd] transition">
+          <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
+        </a>
+        <a href="https://github.com/freddylobato" target="_blank" title="GitHub (@FreddyLobato)" class="inline-flex items-center justify-center w-8 h-8 rounded-md border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] hover:border-[#3e63dd] transition">
+          <i data-lucide="github" class="w-3.5 h-3.5"></i>
+        </a>
+        <a href="https://wa.me/593967701259" target="_blank" title="WhatsApp" class="inline-flex items-center justify-center w-8 h-8 rounded-md border border-slate-200 dark:border-[#2b2b30] bg-white dark:bg-[#19191b] hover:border-[#3e63dd] transition">
+          <i data-lucide="phone" class="w-3.5 h-3.5"></i>
+        </a>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- =========================================================
+       VISOR MODAL PARA CERTIFICADOS Y CAPTURAS
+       ========================================================= -->
+  <div id="lightboxModal" onclick="closeGallery()" class="fixed inset-0 bg-black/85 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+    <div onclick="event.stopPropagation()" class="max-w-4xl w-full bg-white dark:bg-[#19191b] border border-slate-200 dark:border-[#2b2b30] rounded-xl overflow-hidden shadow-2xl">
+      <div class="flex justify-between items-center px-4 py-3 border-b border-slate-200 dark:border-[#2b2b30]">
+        <div>
+          <h4 id="modalTitle" class="text-sm font-bold"></h4>
+          <p id="modalSubtitle" class="text-xs text-[#3e63dd] dark:text-[#5b8def]"></p>
+        </div>
+        <div class="flex items-center gap-2 text-xs">
+          <button onclick="prevSlide()" class="px-2.5 py-1 rounded border border-slate-200 dark:border-[#2b2b30] hover:border-[#3e63dd]">←</button>
+          <span id="modalCounter" class="text-slate-500 dark:text-[#9e9ea7]">1/9</span>
+          <button onclick="nextSlide()" class="px-2.5 py-1 rounded border border-slate-200 dark:border-[#2b2b30] hover:border-[#3e63dd]">→</button>
+          <button onclick="closeGallery()" class="ml-1 px-3 py-1 rounded bg-[#3e63dd] text-white font-medium">Cerrar</button>
+        </div>
+      </div>
+      <div class="bg-slate-100 dark:bg-[#111113] flex items-center justify-center max-h-[78vh] overflow-auto p-2">
+        <img id="modalImage" src="" alt="Vista ampliada" class="max-h-[74vh] w-auto object-contain rounded" />
+      </div>
+    </div>
+  </div>
+
+  <script>
+    lucide.createIcons();
+
+    document.getElementById('themeToggle').addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+    });
+
+    const galleryItems = [
+      { src: "./img/saas-sobre.png", title: "Alquimia Design — Interfaz Cliente", sub: "Invitación digital interactiva y descarga de pase en PNG" },
+      { src: "./img/saas-panel.png", title: "Alquimia Design — Panel Administrativo", sub: "Control de eventos, invitados y base de datos SQL" },
+      { src: "./img/web-roses.png", title: "Premium Roses — Portal Web & Sistema .NET", sub: "Sitio corporativo en Hostinger, sistema C# y herramienta de tickets" },
+      { src: "./img/cert-senescyt.png", title: "Título de Tecnólogo Superior en Desarrollo de Software", sub: "Instituto Superior Tecnológico Vicente León · Registro SENESCYT" },
+      { src: "./img/cert-uea.png", title: "Transformación Digital, IA y Ciberseguridad", sub: "Universidad Estatal Amazónica (Octubre 2025)" },
+      { src: "./img/cert-seinsao.png", title: "Prevención de Riesgos Laborales", sub: "SEINSAO · Construcción y Obras Públicas (2023 · 48 horas)" },
+      { src: "./img/cert-programacion.png", title: "Tendencias Actuales de Programación", sub: "Capacitación Técnica en Desarrollo de Software (2021 · 20 horas)" },
+      { src: "./img/cert-jornada.png", title: "I Jornada de Investigación Vicente León", sub: "TIC y Seguridad y Salud Ocupacional (2019 · 40 horas)" },
+      { src: "./img/cert-pasantias.png", title: "Pasantías Técnicas & Prensa Nacional", sub: "GAD Latacunga / Ministerio de Salud Pública (Latactouristic)" }
+    ];
+    let currentSlide = 0;
+
+    function renderSlide() {
+      const item = galleryItems[currentSlide];
+      document.getElementById('modalImage').src = item.src;
+      document.getElementById('modalTitle').textContent = item.title;
+      document.getElementById('modalSubtitle').textContent = item.sub;
+      document.getElementById('modalCounter').textContent = `${currentSlide + 1}/${galleryItems.length}`;
+    }
+
+    function openGallery(idx) {
+      currentSlide = idx;
+      renderSlide();
+      const modal = document.getElementById('lightboxModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeGallery() {
+      const modal = document.getElementById('lightboxModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function nextSlide() { currentSlide = (currentSlide + 1) % galleryItems.length; renderSlide(); }
+    function prevSlide() { currentSlide = (currentSlide - 1 + galleryItems.length) % galleryItems.length; renderSlide(); }
+
+    document.addEventListener('keydown', e => {
+      if (document.getElementById('lightboxModal').classList.contains('hidden')) return;
+      if (e.key === 'Escape') closeGallery();
+      if (e.key === 'ArrowRight') nextSlide();
+      if (e.key === 'ArrowLeft') prevSlide();
+    });
+  </script>
+</body>
+</html>
